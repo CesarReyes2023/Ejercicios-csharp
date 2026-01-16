@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodigoCascada", "CodigoCascada.csproj", "{AA09EDB1-CC62-9AD8-249D-C320BCD28692}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA09EDB1-CC62-9AD8-249D-C320BCD28692}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA09EDB1-CC62-9AD8-249D-C320BCD28692}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA09EDB1-CC62-9AD8-249D-C320BCD28692}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA09EDB1-CC62-9AD8-249D-C320BCD28692}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0CCFA9EA-7CB5-45B2-B029-49176BE373DC}
+	EndGlobalSection
+EndGlobal

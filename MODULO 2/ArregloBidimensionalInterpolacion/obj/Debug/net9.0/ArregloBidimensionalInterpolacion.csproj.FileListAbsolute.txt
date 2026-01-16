@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\bin\Debug\net9.0\ArregloBidimensionalInterpolacion.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\bin\Debug\net9.0\ArregloBidimensionalInterpolacion.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\bin\Debug\net9.0\ArregloBidimensionalInterpolacion.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\bin\Debug\net9.0\ArregloBidimensionalInterpolacion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\bin\Debug\net9.0\ArregloBidimensionalInterpolacion.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ArregloBidimensionalInterpolacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ArregloBidimensionalInterpolacion.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ArregloBidimensionalInterpolacion.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ArregloBidimensionalInterpolacion.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ArregloBidimensionalInterpolacion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\refint\ArregloBidimensionalInterpolacion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ArregloBidimensionalInterpolacion.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ArregloBidimensionalInterpolacion.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloBidimensionalInterpolacion\obj\Debug\net9.0\ref\ArregloBidimensionalInterpolacion.dll

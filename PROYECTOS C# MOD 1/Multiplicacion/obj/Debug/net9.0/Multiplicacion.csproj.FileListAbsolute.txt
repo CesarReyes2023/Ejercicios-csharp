@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\Multiplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\Multiplicacion.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\Multiplicacion.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\Multiplicacion.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\bin\Debug\net9.0\Multiplicacion.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\bin\Debug\net9.0\Multiplicacion.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\bin\Debug\net9.0\Multiplicacion.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\bin\Debug\net9.0\Multiplicacion.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\bin\Debug\net9.0\Multiplicacion.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\Multiplicacion.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\refint\Multiplicacion.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\Multiplicacion.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\Multiplicacion.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\multiplicacion\obj\Debug\net9.0\ref\Multiplicacion.dll

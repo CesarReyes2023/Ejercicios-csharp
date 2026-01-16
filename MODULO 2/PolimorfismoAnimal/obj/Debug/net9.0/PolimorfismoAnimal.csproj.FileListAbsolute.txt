@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\bin\Debug\net9.0\PolimorfismoAnimal.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\bin\Debug\net9.0\PolimorfismoAnimal.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\bin\Debug\net9.0\PolimorfismoAnimal.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\bin\Debug\net9.0\PolimorfismoAnimal.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\bin\Debug\net9.0\PolimorfismoAnimal.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\PolimorfismoAnimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\PolimorfismoAnimal.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\PolimorfismoAnimal.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\PolimorfismoAnimal.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\PolimorfismoAnimal.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\refint\PolimorfismoAnimal.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\PolimorfismoAnimal.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\PolimorfismoAnimal.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoAnimal\obj\Debug\net9.0\ref\PolimorfismoAnimal.dll

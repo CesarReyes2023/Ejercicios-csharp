@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\bin\Debug\net9.0\IngresarString2.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\bin\Debug\net9.0\IngresarString2.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\bin\Debug\net9.0\IngresarString2.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\bin\Debug\net9.0\IngresarString2.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\bin\Debug\net9.0\IngresarString2.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\IngresarString2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\IngresarString2.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\IngresarString2.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\IngresarString2.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\IngresarString2.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\refint\IngresarString2.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\IngresarString2.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\IngresarString2.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarString2\obj\Debug\net9.0\ref\IngresarString2.dll

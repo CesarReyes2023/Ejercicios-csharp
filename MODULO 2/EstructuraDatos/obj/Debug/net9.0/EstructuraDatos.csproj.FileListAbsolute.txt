@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\bin\Debug\net9.0\EstructuraDatos.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\bin\Debug\net9.0\EstructuraDatos.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\bin\Debug\net9.0\EstructuraDatos.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\bin\Debug\net9.0\EstructuraDatos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\bin\Debug\net9.0\EstructuraDatos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\EstructuraDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\EstructuraDatos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\EstructuraDatos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\EstructuraDatos.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\EstructuraDatos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\refint\EstructuraDatos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\EstructuraDatos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\EstructuraDatos.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EstructuraDatos\obj\Debug\net9.0\ref\EstructuraDatos.dll

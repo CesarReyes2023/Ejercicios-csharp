@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\bin\Debug\net9.0\RemplazoCadenas.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\bin\Debug\net9.0\RemplazoCadenas.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\bin\Debug\net9.0\RemplazoCadenas.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\bin\Debug\net9.0\RemplazoCadenas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\bin\Debug\net9.0\RemplazoCadenas.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\RemplazoCadenas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\RemplazoCadenas.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\RemplazoCadenas.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\RemplazoCadenas.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\RemplazoCadenas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\refint\RemplazoCadenas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\RemplazoCadenas.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\RemplazoCadenas.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RemplazoCadenas\obj\Debug\net9.0\ref\RemplazoCadenas.dll

@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\bin\Debug\net9.0\POOZAPATERIA.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\bin\Debug\net9.0\POOZAPATERIA.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\bin\Debug\net9.0\POOZAPATERIA.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\bin\Debug\net9.0\POOZAPATERIA.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\bin\Debug\net9.0\POOZAPATERIA.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\POOZAPATERIA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\POOZAPATERIA.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\POOZAPATERIA.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\POOZAPATERIA.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\POOZAPATERIA.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\refint\POOZAPATERIA.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\POOZAPATERIA.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\POOZAPATERIA.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\POOZAPATERIA\obj\Debug\net9.0\ref\POOZAPATERIA.dll

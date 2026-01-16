@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\bin\Debug\net9.0\AreaCirculo2.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\bin\Debug\net9.0\AreaCirculo2.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\bin\Debug\net9.0\AreaCirculo2.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\bin\Debug\net9.0\AreaCirculo2.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\bin\Debug\net9.0\AreaCirculo2.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\AreaCirculo2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\AreaCirculo2.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\AreaCirculo2.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\AreaCirculo2.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\AreaCirculo2.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\refint\AreaCirculo2.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\AreaCirculo2.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\AreaCirculo2.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaCirculo2\obj\Debug\net9.0\ref\AreaCirculo2.dll

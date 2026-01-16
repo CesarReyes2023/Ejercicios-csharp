@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolimorfismoAnimal", "PolimorfismoAnimal.csproj", "{BAF22CFB-1429-F40E-0FDF-9236D52F8C16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BAF22CFB-1429-F40E-0FDF-9236D52F8C16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAF22CFB-1429-F40E-0FDF-9236D52F8C16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAF22CFB-1429-F40E-0FDF-9236D52F8C16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAF22CFB-1429-F40E-0FDF-9236D52F8C16}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F458C1B4-3FE5-4A22-A40F-CB517B1B18EF}
+	EndGlobalSection
+EndGlobal

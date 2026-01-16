@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\bin\Debug\net9.0\MatrizTranspuesta.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\bin\Debug\net9.0\MatrizTranspuesta.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\bin\Debug\net9.0\MatrizTranspuesta.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\bin\Debug\net9.0\MatrizTranspuesta.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\bin\Debug\net9.0\MatrizTranspuesta.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\MatrizTranspuesta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\MatrizTranspuesta.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\MatrizTranspuesta.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\MatrizTranspuesta.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\MatrizTranspuesta.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\refint\MatrizTranspuesta.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\MatrizTranspuesta.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\MatrizTranspuesta.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MatrizTranspuesta\obj\Debug\net9.0\ref\MatrizTranspuesta.dll

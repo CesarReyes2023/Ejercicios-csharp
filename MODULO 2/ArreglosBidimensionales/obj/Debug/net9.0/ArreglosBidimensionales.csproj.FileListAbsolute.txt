@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\bin\Debug\net9.0\ArreglosBidimensionales.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\bin\Debug\net9.0\ArreglosBidimensionales.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\bin\Debug\net9.0\ArreglosBidimensionales.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\bin\Debug\net9.0\ArreglosBidimensionales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\bin\Debug\net9.0\ArreglosBidimensionales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ArreglosBidimensionales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ArreglosBidimensionales.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ArreglosBidimensionales.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ArreglosBidimensionales.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ArreglosBidimensionales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\refint\ArreglosBidimensionales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ArreglosBidimensionales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ArreglosBidimensionales.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArreglosBidimensionales\obj\Debug\net9.0\ref\ArreglosBidimensionales.dll

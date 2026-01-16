@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\TiendaIva.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\TiendaIva.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\TiendaIva.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\TiendaIva.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\bin\Debug\net9.0\TiendaIva.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\bin\Debug\net9.0\TiendaIva.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\bin\Debug\net9.0\TiendaIva.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\bin\Debug\net9.0\TiendaIva.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\bin\Debug\net9.0\TiendaIva.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\TiendaIva.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\refint\TiendaIva.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\TiendaIva.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\TiendaIva.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\TiendaIva\obj\Debug\net9.0\ref\TiendaIva.dll

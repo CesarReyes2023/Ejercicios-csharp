@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\bin\Debug\net9.0\OperacionesMatematicas.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\bin\Debug\net9.0\OperacionesMatematicas.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\bin\Debug\net9.0\OperacionesMatematicas.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\bin\Debug\net9.0\OperacionesMatematicas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\bin\Debug\net9.0\OperacionesMatematicas.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\OperacionesMatematicas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\OperacionesMatematicas.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\OperacionesMatematicas.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\OperacionesMatematicas.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\OperacionesMatematicas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\refint\OperacionesMatematicas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\OperacionesMatematicas.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\OperacionesMatematicas.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionesMatematicas\obj\Debug\net9.0\ref\OperacionesMatematicas.dll

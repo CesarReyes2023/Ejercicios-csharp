@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\bin\Debug\net9.0\Biblioteca.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\bin\Debug\net9.0\Biblioteca.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\bin\Debug\net9.0\Biblioteca.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\bin\Debug\net9.0\Biblioteca.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\bin\Debug\net9.0\Biblioteca.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\Biblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\Biblioteca.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\Biblioteca.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\Biblioteca.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\refint\Biblioteca.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\Biblioteca.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\Biblioteca.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Biblioteca\obj\Debug\net9.0\ref\Biblioteca.dll

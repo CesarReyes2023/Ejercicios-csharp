@@ -1,0 +1,5 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ejemploBaseDatos\obj\Debug\net9.0\ejemploBaseDatos.csproj.AssemblyReference.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ejemploBaseDatos\obj\Debug\net9.0\ejemploBaseDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ejemploBaseDatos\obj\Debug\net9.0\ejemploBaseDatos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ejemploBaseDatos\obj\Debug\net9.0\ejemploBaseDatos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ejemploBaseDatos\obj\Debug\net9.0\ejemploBaseDatos.csproj.CoreCompileInputs.cache

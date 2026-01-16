@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\bin\Debug\net9.0\ErroresLogicos.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\bin\Debug\net9.0\ErroresLogicos.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\bin\Debug\net9.0\ErroresLogicos.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\bin\Debug\net9.0\ErroresLogicos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\bin\Debug\net9.0\ErroresLogicos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ErroresLogicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ErroresLogicos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ErroresLogicos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ErroresLogicos.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ErroresLogicos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\refint\ErroresLogicos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ErroresLogicos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ErroresLogicos.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ErroresLogicos\obj\Debug\net9.0\ref\ErroresLogicos.dll

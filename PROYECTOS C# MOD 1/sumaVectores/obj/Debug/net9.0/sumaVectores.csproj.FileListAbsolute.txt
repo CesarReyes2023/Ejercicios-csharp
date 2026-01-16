@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\bin\Debug\net9.0\sumaVectores.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\bin\Debug\net9.0\sumaVectores.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\bin\Debug\net9.0\sumaVectores.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\bin\Debug\net9.0\sumaVectores.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\bin\Debug\net9.0\sumaVectores.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\sumaVectores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\sumaVectores.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\sumaVectores.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\sumaVectores.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\sumaVectores.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\refint\sumaVectores.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\sumaVectores.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\sumaVectores.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\sumaVectores\obj\Debug\net9.0\ref\sumaVectores.dll

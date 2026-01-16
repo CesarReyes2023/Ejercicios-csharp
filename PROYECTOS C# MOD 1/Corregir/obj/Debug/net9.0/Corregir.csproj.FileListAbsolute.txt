@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\Corregir.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\Corregir.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\Corregir.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\Corregir.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\bin\Debug\net9.0\Corregir.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\bin\Debug\net9.0\Corregir.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\bin\Debug\net9.0\Corregir.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\bin\Debug\net9.0\Corregir.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\bin\Debug\net9.0\Corregir.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\Corregir.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\refint\Corregir.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\Corregir.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\Corregir.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Corregir\obj\Debug\net9.0\ref\Corregir.dll

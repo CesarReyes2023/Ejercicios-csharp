@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\bin\Debug\net9.0\MiPrimerPOO.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\bin\Debug\net9.0\MiPrimerPOO.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\bin\Debug\net9.0\MiPrimerPOO.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\bin\Debug\net9.0\MiPrimerPOO.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\bin\Debug\net9.0\MiPrimerPOO.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\MiPrimerPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\MiPrimerPOO.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\MiPrimerPOO.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\MiPrimerPOO.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\MiPrimerPOO.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\refint\MiPrimerPOO.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\MiPrimerPOO.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\MiPrimerPOO.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\MiPrimerPOO\obj\Debug\net9.0\ref\MiPrimerPOO.dll

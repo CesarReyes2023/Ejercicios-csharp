@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\bin\Debug\net9.0\DefinirRuta.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\bin\Debug\net9.0\DefinirRuta.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\bin\Debug\net9.0\DefinirRuta.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\bin\Debug\net9.0\DefinirRuta.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\bin\Debug\net9.0\DefinirRuta.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\DefinirRuta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\DefinirRuta.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\DefinirRuta.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\DefinirRuta.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\DefinirRuta.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\refint\DefinirRuta.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\DefinirRuta.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\DefinirRuta.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DefinirRuta\obj\Debug\net9.0\ref\DefinirRuta.dll

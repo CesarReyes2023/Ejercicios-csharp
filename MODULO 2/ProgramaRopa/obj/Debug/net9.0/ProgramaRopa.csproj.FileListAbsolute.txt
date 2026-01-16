@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\bin\Debug\net9.0\ProgramaRopa.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\bin\Debug\net9.0\ProgramaRopa.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\bin\Debug\net9.0\ProgramaRopa.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\bin\Debug\net9.0\ProgramaRopa.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\bin\Debug\net9.0\ProgramaRopa.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ProgramaRopa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ProgramaRopa.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ProgramaRopa.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ProgramaRopa.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ProgramaRopa.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\refint\ProgramaRopa.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ProgramaRopa.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ProgramaRopa.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ProgramaRopa\obj\Debug\net9.0\ref\ProgramaRopa.dll

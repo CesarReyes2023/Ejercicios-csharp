@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\bin\Debug\net9.0\EjercicioAnimales.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\bin\Debug\net9.0\EjercicioAnimales.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\bin\Debug\net9.0\EjercicioAnimales.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\bin\Debug\net9.0\EjercicioAnimales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\bin\Debug\net9.0\EjercicioAnimales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\EjercicioAnimales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\EjercicioAnimales.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\EjercicioAnimales.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\EjercicioAnimales.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\EjercicioAnimales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\refint\EjercicioAnimales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\EjercicioAnimales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\EjercicioAnimales.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioAnimales\obj\Debug\net9.0\ref\EjercicioAnimales.dll

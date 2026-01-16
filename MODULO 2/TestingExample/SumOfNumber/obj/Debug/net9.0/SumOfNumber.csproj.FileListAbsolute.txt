@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\bin\Debug\net9.0\SumOfNumber.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\bin\Debug\net9.0\SumOfNumber.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\bin\Debug\net9.0\SumOfNumber.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\bin\Debug\net9.0\SumOfNumber.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\bin\Debug\net9.0\SumOfNumber.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\SumOfNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\SumOfNumber.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\SumOfNumber.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\SumOfNumber.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\SumOfNumber.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\refint\SumOfNumber.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\SumOfNumber.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\SumOfNumber.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\TestingExample\SumOfNumber\obj\Debug\net9.0\ref\SumOfNumber.dll

@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\bin\Debug\net9.0\ModificadoresDeAcceso.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\bin\Debug\net9.0\ModificadoresDeAcceso.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\bin\Debug\net9.0\ModificadoresDeAcceso.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\bin\Debug\net9.0\ModificadoresDeAcceso.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\bin\Debug\net9.0\ModificadoresDeAcceso.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ModificadoresDeAcceso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ModificadoresDeAcceso.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ModificadoresDeAcceso.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ModificadoresDeAcceso.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ModificadoresDeAcceso.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\refint\ModificadoresDeAcceso.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ModificadoresDeAcceso.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ModificadoresDeAcceso.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ModificadoresDeAcceso\obj\Debug\net9.0\ref\ModificadoresDeAcceso.dll

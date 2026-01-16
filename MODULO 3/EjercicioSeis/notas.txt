@@ -1,0 +1,1 @@
+Ciclo de vida de una variable: se define, se crea el tipo de variable, se asigna un valor durante el programa se procesa y termina cuando el programa deja de correr

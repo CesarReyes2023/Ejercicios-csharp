@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\bin\Debug\net9.0\EjercicioLista.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\bin\Debug\net9.0\EjercicioLista.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\bin\Debug\net9.0\EjercicioLista.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\bin\Debug\net9.0\EjercicioLista.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\bin\Debug\net9.0\EjercicioLista.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\EjercicioLista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\EjercicioLista.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\EjercicioLista.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\EjercicioLista.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\EjercicioLista.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\refint\EjercicioLista.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\EjercicioLista.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\EjercicioLista.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreglosEjercicios\EjercicioLista\obj\Debug\net9.0\ref\EjercicioLista.dll

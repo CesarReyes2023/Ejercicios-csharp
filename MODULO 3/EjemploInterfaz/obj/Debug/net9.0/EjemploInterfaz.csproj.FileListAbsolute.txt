@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\bin\Debug\net9.0\EjemploInterfaz.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\bin\Debug\net9.0\EjemploInterfaz.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\bin\Debug\net9.0\EjemploInterfaz.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\bin\Debug\net9.0\EjemploInterfaz.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\bin\Debug\net9.0\EjemploInterfaz.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\EjemploInterfaz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\EjemploInterfaz.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\EjemploInterfaz.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\EjemploInterfaz.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\EjemploInterfaz.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\refint\EjemploInterfaz.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\EjemploInterfaz.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\EjemploInterfaz.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjemploInterfaz\obj\Debug\net9.0\ref\EjemploInterfaz.dll

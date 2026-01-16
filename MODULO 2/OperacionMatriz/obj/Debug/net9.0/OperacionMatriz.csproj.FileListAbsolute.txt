@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\bin\Debug\net9.0\OperacionMatriz.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\bin\Debug\net9.0\OperacionMatriz.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\bin\Debug\net9.0\OperacionMatriz.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\bin\Debug\net9.0\OperacionMatriz.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\bin\Debug\net9.0\OperacionMatriz.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\OperacionMatriz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\OperacionMatriz.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\OperacionMatriz.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\OperacionMatriz.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\OperacionMatriz.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\refint\OperacionMatriz.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\OperacionMatriz.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\OperacionMatriz.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\OperacionMatriz\obj\Debug\net9.0\ref\OperacionMatriz.dll

@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\bin\Debug\net9.0\Tabla.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\bin\Debug\net9.0\Tabla.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\bin\Debug\net9.0\Tabla.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\bin\Debug\net9.0\Tabla.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\bin\Debug\net9.0\Tabla.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\Tabla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\Tabla.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\Tabla.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\Tabla.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\Tabla.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\refint\Tabla.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\Tabla.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\Tabla.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Tabla\obj\Debug\net9.0\ref\Tabla.dll

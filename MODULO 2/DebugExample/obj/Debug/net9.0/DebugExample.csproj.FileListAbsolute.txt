@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\bin\Debug\net9.0\DebugExample.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\bin\Debug\net9.0\DebugExample.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\bin\Debug\net9.0\DebugExample.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\bin\Debug\net9.0\DebugExample.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\bin\Debug\net9.0\DebugExample.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\DebugExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\DebugExample.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\DebugExample.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\DebugExample.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\DebugExample.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\refint\DebugExample.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\DebugExample.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\DebugExample.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\DebugExample\obj\Debug\net9.0\ref\DebugExample.dll

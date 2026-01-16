@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\bin\Debug\net9.0\FuncionRecursiva.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\bin\Debug\net9.0\FuncionRecursiva.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\bin\Debug\net9.0\FuncionRecursiva.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\bin\Debug\net9.0\FuncionRecursiva.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\bin\Debug\net9.0\FuncionRecursiva.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\FuncionRecursiva.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\FuncionRecursiva.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\FuncionRecursiva.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\FuncionRecursiva.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\FuncionRecursiva.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\refint\FuncionRecursiva.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\FuncionRecursiva.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\FuncionRecursiva.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\FuncionRecursiva\obj\Debug\net9.0\ref\FuncionRecursiva.dll

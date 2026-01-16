@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\bin\Debug\net9.0\CompararNumeros.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\bin\Debug\net9.0\CompararNumeros.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\bin\Debug\net9.0\CompararNumeros.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\bin\Debug\net9.0\CompararNumeros.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\bin\Debug\net9.0\CompararNumeros.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\CompararNumeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\CompararNumeros.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\CompararNumeros.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\CompararNumeros.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\CompararNumeros.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\refint\CompararNumeros.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\CompararNumeros.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\CompararNumeros.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CompararNumeros\obj\Debug\net9.0\ref\CompararNumeros.dll

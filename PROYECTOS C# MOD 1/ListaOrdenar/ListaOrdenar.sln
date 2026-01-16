@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ListaOrdenar", "ListaOrdenar.csproj", "{A1951102-BDB6-D3FA-BC27-FAD3A0869A61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1951102-BDB6-D3FA-BC27-FAD3A0869A61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1951102-BDB6-D3FA-BC27-FAD3A0869A61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1951102-BDB6-D3FA-BC27-FAD3A0869A61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1951102-BDB6-D3FA-BC27-FAD3A0869A61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F935F498-B09E-499E-B2C3-71592B1B7317}
+	EndGlobalSection
+EndGlobal

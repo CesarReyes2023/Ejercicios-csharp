@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\bin\Debug\net9.0\ConvertirMayuscula.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\bin\Debug\net9.0\ConvertirMayuscula.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\bin\Debug\net9.0\ConvertirMayuscula.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\bin\Debug\net9.0\ConvertirMayuscula.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\bin\Debug\net9.0\ConvertirMayuscula.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ConvertirMayuscula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ConvertirMayuscula.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ConvertirMayuscula.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ConvertirMayuscula.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ConvertirMayuscula.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\refint\ConvertirMayuscula.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ConvertirMayuscula.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ConvertirMayuscula.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ConvertirMayuscula\obj\Debug\net9.0\ref\ConvertirMayuscula.dll

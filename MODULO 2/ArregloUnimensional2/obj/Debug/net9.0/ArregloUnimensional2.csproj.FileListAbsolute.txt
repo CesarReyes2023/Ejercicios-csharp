@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\bin\Debug\net9.0\ArregloUnimensional2.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\bin\Debug\net9.0\ArregloUnimensional2.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\bin\Debug\net9.0\ArregloUnimensional2.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\bin\Debug\net9.0\ArregloUnimensional2.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\bin\Debug\net9.0\ArregloUnimensional2.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ArregloUnimensional2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ArregloUnimensional2.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ArregloUnimensional2.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ArregloUnimensional2.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ArregloUnimensional2.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\refint\ArregloUnimensional2.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ArregloUnimensional2.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ArregloUnimensional2.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\obj\Debug\net9.0\ref\ArregloUnimensional2.dll

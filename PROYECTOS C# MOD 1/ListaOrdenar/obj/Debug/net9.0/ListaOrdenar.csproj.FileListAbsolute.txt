@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\bin\Debug\net9.0\ListaOrdenar.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\bin\Debug\net9.0\ListaOrdenar.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\bin\Debug\net9.0\ListaOrdenar.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\bin\Debug\net9.0\ListaOrdenar.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\bin\Debug\net9.0\ListaOrdenar.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ListaOrdenar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ListaOrdenar.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ListaOrdenar.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ListaOrdenar.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ListaOrdenar.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\refint\ListaOrdenar.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ListaOrdenar.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ListaOrdenar.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\ListaOrdenar\obj\Debug\net9.0\ref\ListaOrdenar.dll

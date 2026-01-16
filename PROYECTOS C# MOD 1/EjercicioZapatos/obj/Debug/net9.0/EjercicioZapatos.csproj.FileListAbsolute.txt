@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\bin\Debug\net9.0\EjercicioZapatos.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\bin\Debug\net9.0\EjercicioZapatos.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\bin\Debug\net9.0\EjercicioZapatos.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\bin\Debug\net9.0\EjercicioZapatos.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\bin\Debug\net9.0\EjercicioZapatos.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\EjercicioZapatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\EjercicioZapatos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\EjercicioZapatos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\EjercicioZapatos.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\EjercicioZapatos.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\refint\EjercicioZapatos.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\EjercicioZapatos.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\EjercicioZapatos.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioZapatos\obj\Debug\net9.0\ref\EjercicioZapatos.dll

@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\bin\Debug\net9.0\Empleador.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\bin\Debug\net9.0\Empleador.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\bin\Debug\net9.0\Empleador.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\bin\Debug\net9.0\Empleador.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\bin\Debug\net9.0\Empleador.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\Empleador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\Empleador.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\Empleador.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\Empleador.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\Empleador.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\refint\Empleador.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\Empleador.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\Empleador.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Empleador\obj\Debug\net9.0\ref\Empleador.dll

@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\bin\Debug\net9.0\FuncionSuma.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\bin\Debug\net9.0\FuncionSuma.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\bin\Debug\net9.0\FuncionSuma.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\bin\Debug\net9.0\FuncionSuma.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\bin\Debug\net9.0\FuncionSuma.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\FuncionSuma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\FuncionSuma.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\FuncionSuma.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\FuncionSuma.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\FuncionSuma.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\refint\FuncionSuma.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\FuncionSuma.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\FuncionSuma.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\FuncionSuma\obj\Debug\net9.0\ref\FuncionSuma.dll

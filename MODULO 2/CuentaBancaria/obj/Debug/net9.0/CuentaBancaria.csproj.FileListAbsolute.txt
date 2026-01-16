@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\bin\Debug\net9.0\CuentaBancaria.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\bin\Debug\net9.0\CuentaBancaria.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\bin\Debug\net9.0\CuentaBancaria.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\bin\Debug\net9.0\CuentaBancaria.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\bin\Debug\net9.0\CuentaBancaria.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\CuentaBancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\CuentaBancaria.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\CuentaBancaria.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\CuentaBancaria.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\CuentaBancaria.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\refint\CuentaBancaria.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\CuentaBancaria.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\CuentaBancaria.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CuentaBancaria\obj\Debug\net9.0\ref\CuentaBancaria.dll

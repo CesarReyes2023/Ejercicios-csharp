@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\bin\Debug\net9.0\Cadenas.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\bin\Debug\net9.0\Cadenas.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\bin\Debug\net9.0\Cadenas.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\bin\Debug\net9.0\Cadenas.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\bin\Debug\net9.0\Cadenas.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\Cadenas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\Cadenas.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\Cadenas.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\Cadenas.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\Cadenas.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\refint\Cadenas.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\Cadenas.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\Cadenas.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Cadenas\obj\Debug\net9.0\ref\Cadenas.dll

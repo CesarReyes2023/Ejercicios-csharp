@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\bin\Debug\net9.0\EjercicioColores.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\bin\Debug\net9.0\EjercicioColores.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\bin\Debug\net9.0\EjercicioColores.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\bin\Debug\net9.0\EjercicioColores.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\bin\Debug\net9.0\EjercicioColores.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\EjercicioColores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\EjercicioColores.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\EjercicioColores.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\EjercicioColores.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\EjercicioColores.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\refint\EjercicioColores.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\EjercicioColores.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\EjercicioColores.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioColores\obj\Debug\net9.0\ref\EjercicioColores.dll

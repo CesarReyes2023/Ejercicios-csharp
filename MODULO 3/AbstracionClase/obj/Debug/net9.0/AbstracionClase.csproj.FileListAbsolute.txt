@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\bin\Debug\net9.0\AbstracionClase.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\bin\Debug\net9.0\AbstracionClase.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\bin\Debug\net9.0\AbstracionClase.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\bin\Debug\net9.0\AbstracionClase.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\bin\Debug\net9.0\AbstracionClase.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\AbstracionClase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\AbstracionClase.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\AbstracionClase.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\AbstracionClase.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\AbstracionClase.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\refint\AbstracionClase.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\AbstracionClase.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\AbstracionClase.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbstracionClase\obj\Debug\net9.0\ref\AbstracionClase.dll

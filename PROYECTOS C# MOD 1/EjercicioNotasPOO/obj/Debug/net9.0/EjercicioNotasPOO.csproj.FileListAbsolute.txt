@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\bin\Debug\net9.0\EjercicioNotasPOO.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\bin\Debug\net9.0\EjercicioNotasPOO.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\bin\Debug\net9.0\EjercicioNotasPOO.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\bin\Debug\net9.0\EjercicioNotasPOO.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\bin\Debug\net9.0\EjercicioNotasPOO.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\EjercicioNotasPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\EjercicioNotasPOO.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\EjercicioNotasPOO.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\EjercicioNotasPOO.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\EjercicioNotasPOO.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\refint\EjercicioNotasPOO.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\EjercicioNotasPOO.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\EjercicioNotasPOO.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotasPOO\obj\Debug\net9.0\ref\EjercicioNotasPOO.dll

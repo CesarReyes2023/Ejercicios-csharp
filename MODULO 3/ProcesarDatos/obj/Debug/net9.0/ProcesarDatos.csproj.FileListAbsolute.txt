@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\bin\Debug\net9.0\ProcesarDatos.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\bin\Debug\net9.0\ProcesarDatos.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\bin\Debug\net9.0\ProcesarDatos.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\bin\Debug\net9.0\ProcesarDatos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\bin\Debug\net9.0\ProcesarDatos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ProcesarDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ProcesarDatos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ProcesarDatos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ProcesarDatos.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ProcesarDatos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\refint\ProcesarDatos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ProcesarDatos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ProcesarDatos.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\ProcesarDatos\obj\Debug\net9.0\ref\ProcesarDatos.dll

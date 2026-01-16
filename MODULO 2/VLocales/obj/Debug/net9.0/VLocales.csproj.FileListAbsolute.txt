@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\bin\Debug\net9.0\VLocales.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\bin\Debug\net9.0\VLocales.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\bin\Debug\net9.0\VLocales.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\bin\Debug\net9.0\VLocales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\bin\Debug\net9.0\VLocales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\VLocales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\VLocales.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\VLocales.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\VLocales.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\VLocales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\refint\VLocales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\VLocales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\VLocales.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VLocales\obj\Debug\net9.0\ref\VLocales.dll

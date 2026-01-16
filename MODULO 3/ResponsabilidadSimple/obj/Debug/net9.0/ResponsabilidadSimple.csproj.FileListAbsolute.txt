@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\bin\Debug\net9.0\ResponsabilidadSimple.exe
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\bin\Debug\net9.0\ResponsabilidadSimple.deps.json
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\bin\Debug\net9.0\ResponsabilidadSimple.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\bin\Debug\net9.0\ResponsabilidadSimple.dll
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\bin\Debug\net9.0\ResponsabilidadSimple.pdb
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ResponsabilidadSimple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ResponsabilidadSimple.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ResponsabilidadSimple.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ResponsabilidadSimple.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ResponsabilidadSimple.dll
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\refint\ResponsabilidadSimple.dll
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ResponsabilidadSimple.pdb
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ResponsabilidadSimple.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\ResponsabilidadSimple\obj\Debug\net9.0\ref\ResponsabilidadSimple.dll

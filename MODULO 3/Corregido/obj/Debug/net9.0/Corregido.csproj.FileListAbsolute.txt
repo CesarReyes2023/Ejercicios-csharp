@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\bin\Debug\net9.0\Corregido.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\bin\Debug\net9.0\Corregido.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\bin\Debug\net9.0\Corregido.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\bin\Debug\net9.0\Corregido.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\bin\Debug\net9.0\Corregido.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\Corregido.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\Corregido.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\Corregido.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\Corregido.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\Corregido.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\refint\Corregido.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\Corregido.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\Corregido.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\Corregido\obj\Debug\net9.0\ref\Corregido.dll

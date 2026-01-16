@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\bin\Debug\net9.0\InterfacesArea.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\bin\Debug\net9.0\InterfacesArea.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\bin\Debug\net9.0\InterfacesArea.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\bin\Debug\net9.0\InterfacesArea.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\bin\Debug\net9.0\InterfacesArea.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\InterfacesArea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\InterfacesArea.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\InterfacesArea.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\InterfacesArea.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\InterfacesArea.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\refint\InterfacesArea.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\InterfacesArea.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\InterfacesArea.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\InterfacesArea\obj\Debug\net9.0\ref\InterfacesArea.dll

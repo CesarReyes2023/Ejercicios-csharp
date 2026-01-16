@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\bin\Debug\net9.0\MenuOperaciones.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\bin\Debug\net9.0\MenuOperaciones.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\bin\Debug\net9.0\MenuOperaciones.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\bin\Debug\net9.0\MenuOperaciones.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\bin\Debug\net9.0\MenuOperaciones.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\MenuOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\MenuOperaciones.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\MenuOperaciones.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\MenuOperaciones.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\MenuOperaciones.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\refint\MenuOperaciones.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\MenuOperaciones.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\MenuOperaciones.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\MenuOperaciones\obj\Debug\net9.0\ref\MenuOperaciones.dll

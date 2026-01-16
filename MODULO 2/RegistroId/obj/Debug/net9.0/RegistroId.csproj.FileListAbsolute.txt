@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\bin\Debug\net9.0\RegistroId.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\bin\Debug\net9.0\RegistroId.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\bin\Debug\net9.0\RegistroId.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\bin\Debug\net9.0\RegistroId.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\bin\Debug\net9.0\RegistroId.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\RegistroId.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\RegistroId.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\RegistroId.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\RegistroId.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\RegistroId.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\refint\RegistroId.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\RegistroId.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\RegistroId.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroId\obj\Debug\net9.0\ref\RegistroId.dll

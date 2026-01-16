@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\bin\Debug\net9.0\CicloVida.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\bin\Debug\net9.0\CicloVida.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\bin\Debug\net9.0\CicloVida.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\bin\Debug\net9.0\CicloVida.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\bin\Debug\net9.0\CicloVida.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\CicloVida.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\CicloVida.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\CicloVida.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\CicloVida.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\CicloVida.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\refint\CicloVida.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\CicloVida.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\CicloVida.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CicloVida\obj\Debug\net9.0\ref\CicloVida.dll

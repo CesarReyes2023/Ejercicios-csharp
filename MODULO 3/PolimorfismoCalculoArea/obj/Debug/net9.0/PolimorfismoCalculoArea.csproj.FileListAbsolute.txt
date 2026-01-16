@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\bin\Debug\net9.0\PolimorfismoCalculoArea.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\bin\Debug\net9.0\PolimorfismoCalculoArea.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\bin\Debug\net9.0\PolimorfismoCalculoArea.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\bin\Debug\net9.0\PolimorfismoCalculoArea.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\bin\Debug\net9.0\PolimorfismoCalculoArea.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\PolimorfismoCalculoArea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\PolimorfismoCalculoArea.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\PolimorfismoCalculoArea.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\PolimorfismoCalculoArea.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\PolimorfismoCalculoArea.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\refint\PolimorfismoCalculoArea.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\PolimorfismoCalculoArea.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\PolimorfismoCalculoArea.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculoArea\obj\Debug\net9.0\ref\PolimorfismoCalculoArea.dll

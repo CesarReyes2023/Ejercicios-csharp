@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\bin\Debug\net9.0\AreaTrapecio.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\bin\Debug\net9.0\AreaTrapecio.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\bin\Debug\net9.0\AreaTrapecio.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\bin\Debug\net9.0\AreaTrapecio.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\bin\Debug\net9.0\AreaTrapecio.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\AreaTrapecio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\AreaTrapecio.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\AreaTrapecio.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\AreaTrapecio.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\AreaTrapecio.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\refint\AreaTrapecio.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\AreaTrapecio.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\AreaTrapecio.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\AreaTrapecio\obj\Debug\net9.0\ref\AreaTrapecio.dll

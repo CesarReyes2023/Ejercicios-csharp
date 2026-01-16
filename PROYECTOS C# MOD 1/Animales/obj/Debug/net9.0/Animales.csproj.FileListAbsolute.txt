@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\bin\Debug\net9.0\Animales.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\bin\Debug\net9.0\Animales.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\bin\Debug\net9.0\Animales.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\bin\Debug\net9.0\Animales.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\bin\Debug\net9.0\Animales.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\Animales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\Animales.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\Animales.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\Animales.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\Animales.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\refint\Animales.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\Animales.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\Animales.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Animales\obj\Debug\net9.0\ref\Animales.dll

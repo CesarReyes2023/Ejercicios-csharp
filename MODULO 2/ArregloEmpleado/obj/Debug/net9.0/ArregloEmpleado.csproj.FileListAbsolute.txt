@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\bin\Debug\net9.0\ArregloEmpleado.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\bin\Debug\net9.0\ArregloEmpleado.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\bin\Debug\net9.0\ArregloEmpleado.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\bin\Debug\net9.0\ArregloEmpleado.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\bin\Debug\net9.0\ArregloEmpleado.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ArregloEmpleado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ArregloEmpleado.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ArregloEmpleado.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ArregloEmpleado.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ArregloEmpleado.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\refint\ArregloEmpleado.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ArregloEmpleado.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ArregloEmpleado.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloEmpleado\obj\Debug\net9.0\ref\ArregloEmpleado.dll

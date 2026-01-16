@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\bin\Debug\net9.0\ArregloUnimensional3Conteo.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\bin\Debug\net9.0\ArregloUnimensional3Conteo.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\bin\Debug\net9.0\ArregloUnimensional3Conteo.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\bin\Debug\net9.0\ArregloUnimensional3Conteo.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\bin\Debug\net9.0\ArregloUnimensional3Conteo.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ArregloUnimensional3Conteo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ArregloUnimensional3Conteo.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ArregloUnimensional3Conteo.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ArregloUnimensional3Conteo.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ArregloUnimensional3Conteo.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\refint\ArregloUnimensional3Conteo.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ArregloUnimensional3Conteo.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ArregloUnimensional3Conteo.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\ArregloUnimensional2\ArregloUnimensional3Conteo\obj\Debug\net9.0\ref\ArregloUnimensional3Conteo.dll

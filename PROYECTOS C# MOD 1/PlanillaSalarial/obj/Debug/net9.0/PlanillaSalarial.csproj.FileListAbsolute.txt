@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\bin\Debug\net9.0\PlanillaSalarial.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\bin\Debug\net9.0\PlanillaSalarial.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\bin\Debug\net9.0\PlanillaSalarial.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\bin\Debug\net9.0\PlanillaSalarial.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\bin\Debug\net9.0\PlanillaSalarial.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\PlanillaSalarial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\PlanillaSalarial.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\PlanillaSalarial.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\PlanillaSalarial.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\PlanillaSalarial.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\refint\PlanillaSalarial.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\PlanillaSalarial.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\PlanillaSalarial.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PlanillaSalarial\obj\Debug\net9.0\ref\PlanillaSalarial.dll

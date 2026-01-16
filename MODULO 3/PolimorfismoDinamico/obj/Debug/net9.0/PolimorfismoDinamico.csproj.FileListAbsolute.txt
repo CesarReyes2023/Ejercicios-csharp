@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\bin\Debug\net9.0\PolimorfismoDinamico.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\bin\Debug\net9.0\PolimorfismoDinamico.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\bin\Debug\net9.0\PolimorfismoDinamico.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\bin\Debug\net9.0\PolimorfismoDinamico.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\bin\Debug\net9.0\PolimorfismoDinamico.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\PolimorfismoDinamico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\PolimorfismoDinamico.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\PolimorfismoDinamico.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\PolimorfismoDinamico.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\PolimorfismoDinamico.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\refint\PolimorfismoDinamico.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\PolimorfismoDinamico.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\PolimorfismoDinamico.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoDinamico\obj\Debug\net9.0\ref\PolimorfismoDinamico.dll

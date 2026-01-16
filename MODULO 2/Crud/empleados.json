@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Cesar Enrique Reyes Melendez",
+    "Edad": 30,
+    "Puesto": "Gerente",
+    "Salario": 5000
+  },
+  {
+    "Id": 2,
+    "Nombre": "Carlos Adonay Hernandez",
+    "Edad": 37,
+    "Puesto": "Sub-Gerente",
+    "Salario": 2500
+  },
+  {
+    "Id": 3,
+    "Nombre": "Marco Antonio Solis",
+    "Edad": 35,
+    "Puesto": "Ventas",
+    "Salario": 800
+  },
+  {
+    "Id": 4,
+    "Nombre": "Abigail Antonia Salazar Jimenez",
+    "Edad": 25,
+    "Puesto": "Recursos Humanos",
+    "Salario": 600
+  },
+  {
+    "Id": 5,
+    "Nombre": "Gabriela Esmeralda Gutierrez Ayala",
+    "Edad": 28,
+    "Puesto": "Dise\u00F1adora Grafica",
+    "Salario": 700
+  },
+  {
+    "Id": 6,
+    "Nombre": "Carlos Adonay Reyes",
+    "Edad": 2,
+    "Puesto": "Gerente",
+    "Salario": 650
+  }
+]

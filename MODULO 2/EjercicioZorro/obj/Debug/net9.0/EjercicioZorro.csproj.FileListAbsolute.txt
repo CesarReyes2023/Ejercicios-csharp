@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\bin\Debug\net9.0\EjercicioZorro.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\bin\Debug\net9.0\EjercicioZorro.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\bin\Debug\net9.0\EjercicioZorro.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\bin\Debug\net9.0\EjercicioZorro.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\bin\Debug\net9.0\EjercicioZorro.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\EjercicioZorro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\EjercicioZorro.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\EjercicioZorro.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\EjercicioZorro.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\EjercicioZorro.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\refint\EjercicioZorro.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\EjercicioZorro.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\EjercicioZorro.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioZorro\obj\Debug\net9.0\ref\EjercicioZorro.dll

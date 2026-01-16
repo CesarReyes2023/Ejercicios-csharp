@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\bin\Debug\net9.0\EjercicioSumaBidimensional.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\bin\Debug\net9.0\EjercicioSumaBidimensional.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\bin\Debug\net9.0\EjercicioSumaBidimensional.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\bin\Debug\net9.0\EjercicioSumaBidimensional.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\bin\Debug\net9.0\EjercicioSumaBidimensional.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\EjercicioSumaBidimensional.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\EjercicioSumaBidimensional.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\EjercicioSumaBidimensional.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\EjercicioSumaBidimensional.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\EjercicioSumaBidimensional.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\refint\EjercicioSumaBidimensional.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\EjercicioSumaBidimensional.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\EjercicioSumaBidimensional.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioSumaBidimensional\obj\Debug\net9.0\ref\EjercicioSumaBidimensional.dll

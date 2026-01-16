@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\bin\Debug\net9.0\EjercicioPropuesto1.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\bin\Debug\net9.0\EjercicioPropuesto1.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\bin\Debug\net9.0\EjercicioPropuesto1.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\bin\Debug\net9.0\EjercicioPropuesto1.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\bin\Debug\net9.0\EjercicioPropuesto1.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\EjercicioPropuesto1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\EjercicioPropuesto1.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\EjercicioPropuesto1.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\EjercicioPropuesto1.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\EjercicioPropuesto1.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\refint\EjercicioPropuesto1.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\EjercicioPropuesto1.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\EjercicioPropuesto1.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioPropuesto1\obj\Debug\net9.0\ref\EjercicioPropuesto1.dll

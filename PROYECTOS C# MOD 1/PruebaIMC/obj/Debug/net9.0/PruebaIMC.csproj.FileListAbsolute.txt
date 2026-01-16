@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\bin\Debug\net9.0\PruebaIMC.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\bin\Debug\net9.0\PruebaIMC.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\bin\Debug\net9.0\PruebaIMC.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\bin\Debug\net9.0\PruebaIMC.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\bin\Debug\net9.0\PruebaIMC.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\PruebaIMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\PruebaIMC.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\PruebaIMC.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\PruebaIMC.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\PruebaIMC.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\refint\PruebaIMC.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\PruebaIMC.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\PruebaIMC.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\PruebaIMC\obj\Debug\net9.0\ref\PruebaIMC.dll

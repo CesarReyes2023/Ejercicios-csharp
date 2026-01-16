@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ArregloUnimensional3Conteo/1.0.0": {
+        "runtime": {
+          "ArregloUnimensional3Conteo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ArregloUnimensional3Conteo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

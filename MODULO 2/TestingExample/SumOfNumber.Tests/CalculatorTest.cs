@@ -1,0 +1,13 @@
+using Xunit;
+
+public class CalculatorTest
+{
+    [Fact]
+    public void SumOf4And6()
+    {
+        var calculator = new Calculator();
+        var result = calculator.Sum(4, 6);
+
+        Assert.Equal(10, result);
+    }
+}

@@ -1,0 +1,4 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Funciones\obj\Debug\net9.0\Funciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Funciones\obj\Debug\net9.0\Funciones.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Funciones\obj\Debug\net9.0\Funciones.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Funciones\obj\Debug\net9.0\Funciones.csproj.CoreCompileInputs.cache

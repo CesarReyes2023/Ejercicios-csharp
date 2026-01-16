@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\bin\Debug\net9.0\HolaMundo.exe
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\bin\Debug\net9.0\HolaMundo.deps.json
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\bin\Debug\net9.0\HolaMundo.runtimeconfig.json
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\bin\Debug\net9.0\HolaMundo.dll
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\bin\Debug\net9.0\HolaMundo.pdb
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\HolaMundo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\HolaMundo.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\HolaMundo.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\HolaMundo.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\HolaMundo.dll
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\refint\HolaMundo.dll
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\HolaMundo.pdb
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\HolaMundo.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\PROYECTOS C# MOD 1\HolaMundo\obj\Debug\net9.0\ref\HolaMundo.dll

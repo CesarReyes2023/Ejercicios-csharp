@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\bin\Debug\net9.0\RegistroAlumnos.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\bin\Debug\net9.0\RegistroAlumnos.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\bin\Debug\net9.0\RegistroAlumnos.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\bin\Debug\net9.0\RegistroAlumnos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\bin\Debug\net9.0\RegistroAlumnos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\RegistroAlumnos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\RegistroAlumnos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\RegistroAlumnos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\RegistroAlumnos.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\RegistroAlumnos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\refint\RegistroAlumnos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\RegistroAlumnos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\RegistroAlumnos.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroAlumnos\obj\Debug\net9.0\ref\RegistroAlumnos.dll

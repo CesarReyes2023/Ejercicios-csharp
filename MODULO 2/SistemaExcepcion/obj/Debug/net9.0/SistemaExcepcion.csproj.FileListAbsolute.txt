@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\bin\Debug\net9.0\SistemaExcepcion.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\bin\Debug\net9.0\SistemaExcepcion.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\bin\Debug\net9.0\SistemaExcepcion.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\bin\Debug\net9.0\SistemaExcepcion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\bin\Debug\net9.0\SistemaExcepcion.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\SistemaExcepcion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\SistemaExcepcion.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\SistemaExcepcion.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\SistemaExcepcion.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\SistemaExcepcion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\refint\SistemaExcepcion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\SistemaExcepcion.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\SistemaExcepcion.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\SistemaExcepcion\obj\Debug\net9.0\ref\SistemaExcepcion.dll

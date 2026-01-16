@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\bin\Debug\net9.0\EjercicioArregloNumeros.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\bin\Debug\net9.0\EjercicioArregloNumeros.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\bin\Debug\net9.0\EjercicioArregloNumeros.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\bin\Debug\net9.0\EjercicioArregloNumeros.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\bin\Debug\net9.0\EjercicioArregloNumeros.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\EjercicioArregloNumeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\EjercicioArregloNumeros.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\EjercicioArregloNumeros.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\EjercicioArregloNumeros.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\EjercicioArregloNumeros.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\refint\EjercicioArregloNumeros.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\EjercicioArregloNumeros.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\EjercicioArregloNumeros.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioArregloNumeros\obj\Debug\net9.0\ref\EjercicioArregloNumeros.dll

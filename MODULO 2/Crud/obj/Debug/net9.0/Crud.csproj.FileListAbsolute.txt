@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\bin\Debug\net9.0\Crud.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\bin\Debug\net9.0\Crud.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\bin\Debug\net9.0\Crud.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\bin\Debug\net9.0\Crud.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\bin\Debug\net9.0\Crud.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\Crud.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\Crud.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\Crud.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\Crud.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\Crud.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\refint\Crud.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\Crud.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\Crud.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Crud\obj\Debug\net9.0\ref\Crud.dll

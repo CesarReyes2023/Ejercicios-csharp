@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\bin\Debug\net9.0\Carro.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\bin\Debug\net9.0\Carro.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\bin\Debug\net9.0\Carro.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\bin\Debug\net9.0\Carro.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\bin\Debug\net9.0\Carro.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\Carro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\Carro.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\Carro.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\Carro.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\Carro.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\refint\Carro.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\Carro.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\Carro.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Carro\obj\Debug\net9.0\ref\Carro.dll

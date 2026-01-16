@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\bin\Debug\net9.0\VariablesGlobales.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\bin\Debug\net9.0\VariablesGlobales.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\bin\Debug\net9.0\VariablesGlobales.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\bin\Debug\net9.0\VariablesGlobales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\bin\Debug\net9.0\VariablesGlobales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\VariablesGlobales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\VariablesGlobales.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\VariablesGlobales.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\VariablesGlobales.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\VariablesGlobales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\refint\VariablesGlobales.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\VariablesGlobales.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\VariablesGlobales.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\VariablesGlobales\obj\Debug\net9.0\ref\VariablesGlobales.dll

@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\bin\Debug\net9.0\AregloBidimensionalString.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\bin\Debug\net9.0\AregloBidimensionalString.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\bin\Debug\net9.0\AregloBidimensionalString.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\bin\Debug\net9.0\AregloBidimensionalString.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\bin\Debug\net9.0\AregloBidimensionalString.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\AregloBidimensionalString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\AregloBidimensionalString.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\AregloBidimensionalString.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\AregloBidimensionalString.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\AregloBidimensionalString.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\refint\AregloBidimensionalString.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\AregloBidimensionalString.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\AregloBidimensionalString.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\AregloBidimensionalString\obj\Debug\net9.0\ref\AregloBidimensionalString.dll

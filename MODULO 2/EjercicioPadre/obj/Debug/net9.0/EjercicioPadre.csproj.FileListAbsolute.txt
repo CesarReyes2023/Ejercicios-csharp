@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\bin\Debug\net9.0\EjercicioPadre.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\bin\Debug\net9.0\EjercicioPadre.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\bin\Debug\net9.0\EjercicioPadre.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\bin\Debug\net9.0\EjercicioPadre.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\bin\Debug\net9.0\EjercicioPadre.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\EjercicioPadre.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\EjercicioPadre.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\EjercicioPadre.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\EjercicioPadre.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\EjercicioPadre.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\refint\EjercicioPadre.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\EjercicioPadre.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\EjercicioPadre.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPadre\obj\Debug\net9.0\ref\EjercicioPadre.dll

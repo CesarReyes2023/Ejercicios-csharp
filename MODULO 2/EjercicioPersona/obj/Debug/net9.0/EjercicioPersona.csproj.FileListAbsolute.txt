@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\bin\Debug\net9.0\EjercicioPersona.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\bin\Debug\net9.0\EjercicioPersona.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\bin\Debug\net9.0\EjercicioPersona.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\bin\Debug\net9.0\EjercicioPersona.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\bin\Debug\net9.0\EjercicioPersona.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\EjercicioPersona.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\EjercicioPersona.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\EjercicioPersona.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\EjercicioPersona.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\EjercicioPersona.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\refint\EjercicioPersona.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\EjercicioPersona.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\EjercicioPersona.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioPersona\obj\Debug\net9.0\ref\EjercicioPersona.dll

@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\bin\Debug\net9.0\Agua.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\bin\Debug\net9.0\Agua.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\bin\Debug\net9.0\Agua.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\bin\Debug\net9.0\Agua.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\bin\Debug\net9.0\Agua.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\Agua.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\Agua.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\Agua.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\Agua.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\Agua.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\refint\Agua.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\Agua.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\Agua.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\Agua\obj\Debug\net9.0\ref\Agua.dll

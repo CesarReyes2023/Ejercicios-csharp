@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="class_examen" kind="class" language="C#" prot="public">
+    <compoundname>Examen</compoundname>
+    <sectiondef kind="property">
+      <memberdef kind="property" id="class_examen_1ab991b9e75c85bf88a5f796efc6e8c2df" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="yes" privatesettable="no" protectedsettable="no">
+        <type>double</type>
+        <definition>double Examen.Nota1</definition>
+        <argsstring></argsstring>
+        <name>Nota1</name>
+        <qualifiedname>Examen.Nota1</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="5" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="5" bodyend="5"/>
+      </memberdef>
+      <memberdef kind="property" id="class_examen_1a814a752db6541181f6941d2adf90588e" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="yes" privatesettable="no" protectedsettable="no">
+        <type>double</type>
+        <definition>double Examen.Nota2</definition>
+        <argsstring></argsstring>
+        <name>Nota2</name>
+        <qualifiedname>Examen.Nota2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="6" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="6" bodyend="6"/>
+      </memberdef>
+      <memberdef kind="property" id="class_examen_1a5586be5fdfbe447fd34fe866d306b2aa" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="yes" privatesettable="no" protectedsettable="no">
+        <type>double</type>
+        <definition>double Examen.Nota3</definition>
+        <argsstring></argsstring>
+        <name>Nota3</name>
+        <qualifiedname>Examen.Nota3</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="7" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="7" bodyend="7"/>
+      </memberdef>
+      <memberdef kind="property" id="class_examen_1aee42a6a58387fd8a21b9bf5a86a54175" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="no" privatesettable="yes" protectedsettable="no">
+        <type>double</type>
+        <definition>double Examen.NotaFinal</definition>
+        <argsstring></argsstring>
+        <name>NotaFinal</name>
+        <qualifiedname>Examen.NotaFinal</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="8" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="8" bodyend="8"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_examen_1ad20f31118af8646ff584c5b87b143a5e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Examen.CalcularNotaFinal</definition>
+        <argsstring>()</argsstring>
+        <name>CalcularNotaFinal</name>
+        <qualifiedname>Examen.CalcularNotaFinal</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="11" column="17" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="11" bodyend="14"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="3" column="1" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="4" bodyend="15"/>
+    <listofallmembers>
+      <member refid="class_examen_1ad20f31118af8646ff584c5b87b143a5e" prot="public" virt="non-virtual"><scope>Examen</scope><name>CalcularNotaFinal</name></member>
+      <member refid="class_examen_1ab991b9e75c85bf88a5f796efc6e8c2df" prot="public" virt="non-virtual"><scope>Examen</scope><name>Nota1</name></member>
+      <member refid="class_examen_1a814a752db6541181f6941d2adf90588e" prot="public" virt="non-virtual"><scope>Examen</scope><name>Nota2</name></member>
+      <member refid="class_examen_1a5586be5fdfbe447fd34fe866d306b2aa" prot="public" virt="non-virtual"><scope>Examen</scope><name>Nota3</name></member>
+      <member refid="class_examen_1aee42a6a58387fd8a21b9bf5a86a54175" prot="public" virt="non-virtual"><scope>Examen</scope><name>NotaFinal</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

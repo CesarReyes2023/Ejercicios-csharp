@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\bin\Debug\net9.0\PolimorfismoCalculo.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\bin\Debug\net9.0\PolimorfismoCalculo.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\bin\Debug\net9.0\PolimorfismoCalculo.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\bin\Debug\net9.0\PolimorfismoCalculo.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\bin\Debug\net9.0\PolimorfismoCalculo.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\PolimorfismoCalculo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\PolimorfismoCalculo.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\PolimorfismoCalculo.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\PolimorfismoCalculo.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\PolimorfismoCalculo.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\refint\PolimorfismoCalculo.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\PolimorfismoCalculo.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\PolimorfismoCalculo.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoCalculo\obj\Debug\net9.0\ref\PolimorfismoCalculo.dll

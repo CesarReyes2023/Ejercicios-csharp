@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\bin\Debug\net9.0\CalculoArea.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\bin\Debug\net9.0\CalculoArea.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\bin\Debug\net9.0\CalculoArea.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\bin\Debug\net9.0\CalculoArea.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\bin\Debug\net9.0\CalculoArea.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\CalculoArea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\CalculoArea.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\CalculoArea.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\CalculoArea.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\CalculoArea.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\refint\CalculoArea.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\CalculoArea.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\CalculoArea.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\CalculoArea\obj\Debug\net9.0\ref\CalculoArea.dll

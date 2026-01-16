@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\bin\Debug\net9.0\CodigoCascada.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\bin\Debug\net9.0\CodigoCascada.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\bin\Debug\net9.0\CodigoCascada.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\bin\Debug\net9.0\CodigoCascada.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\bin\Debug\net9.0\CodigoCascada.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\CodigoCascada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\CodigoCascada.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\CodigoCascada.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\CodigoCascada.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\CodigoCascada.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\refint\CodigoCascada.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\CodigoCascada.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\CodigoCascada.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoCascada\obj\Debug\net9.0\ref\CodigoCascada.dll

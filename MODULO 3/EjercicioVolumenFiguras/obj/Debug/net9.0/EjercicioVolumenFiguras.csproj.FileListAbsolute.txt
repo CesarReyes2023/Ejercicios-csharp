@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\bin\Debug\net9.0\EjercicioVolumenFiguras.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\bin\Debug\net9.0\EjercicioVolumenFiguras.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\bin\Debug\net9.0\EjercicioVolumenFiguras.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\bin\Debug\net9.0\EjercicioVolumenFiguras.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\bin\Debug\net9.0\EjercicioVolumenFiguras.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\EjercicioVolumenFiguras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\EjercicioVolumenFiguras.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\EjercicioVolumenFiguras.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\EjercicioVolumenFiguras.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\EjercicioVolumenFiguras.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\refint\EjercicioVolumenFiguras.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\EjercicioVolumenFiguras.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\EjercicioVolumenFiguras.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioVolumenFiguras\obj\Debug\net9.0\ref\EjercicioVolumenFiguras.dll

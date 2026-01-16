@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.15.0" xml:lang="en-US">
+  <compound refid="class_alumno" kind="class"><name>Alumno</name>
+    <member refid="class_alumno_1abb3b55a8f1b3b056cc8e38b93d539f23" kind="property"><name>Nombre</name></member>
+    <member refid="class_alumno_1a6b4a58d79f2e64fb08ef2b5637747b69" kind="property"><name>Apellido</name></member>
+    <member refid="class_alumno_1a0eb18524900a28cedd3f905f4a7b8d33" kind="property"><name>Dui</name></member>
+    <member refid="class_alumno_1aa206d5993fad0a4d04689cc861a54c75" kind="property"><name>NotaFinal</name></member>
+    <member refid="class_alumno_1aee51e69292875e36d048d26c7dbdacb8" kind="property"><name>ExamenAlumno</name></member>
+    <member refid="class_alumno_1ac5380e8c8117aa0a1dd49528a32fef1b" kind="function"><name>AsignarNotaFinal</name></member>
+    <member refid="class_alumno_1a98e3e725f329b08287f92bc577146a2b" kind="function"><name>MostrarDatos</name></member>
+  </compound>
+  <compound refid="class_examen" kind="class"><name>Examen</name>
+    <member refid="class_examen_1ab991b9e75c85bf88a5f796efc6e8c2df" kind="property"><name>Nota1</name></member>
+    <member refid="class_examen_1a814a752db6541181f6941d2adf90588e" kind="property"><name>Nota2</name></member>
+    <member refid="class_examen_1a5586be5fdfbe447fd34fe866d306b2aa" kind="property"><name>Nota3</name></member>
+    <member refid="class_examen_1aee42a6a58387fd8a21b9bf5a86a54175" kind="property"><name>NotaFinal</name></member>
+    <member refid="class_examen_1ad20f31118af8646ff584c5b87b143a5e" kind="function"><name>CalcularNotaFinal</name></member>
+  </compound>
+  <compound refid="class_program" kind="class"><name>Program</name>
+    <member refid="class_program_1ad22b0f776312e09174fc36a1e4bade60" kind="function"><name>Main</name></member>
+  </compound>
+  <compound refid="namespaceglobal_1_1_system" kind="namespace"><name>global::System</name>
+  </compound>
+  <compound refid="namespaceglobal_1_1_system_1_1_collections_1_1_generic" kind="namespace"><name>global::System::Collections::Generic</name>
+  </compound>
+  <compound refid="namespaceglobal_1_1_system_1_1_i_o" kind="namespace"><name>global::System::IO</name>
+  </compound>
+  <compound refid="namespaceglobal_1_1_system_1_1_linq" kind="namespace"><name>global::System::Linq</name>
+  </compound>
+  <compound refid="namespaceglobal_1_1_system_1_1_net_1_1_http" kind="namespace"><name>global::System::Net::Http</name>
+  </compound>
+  <compound refid="namespaceglobal_1_1_system_1_1_threading" kind="namespace"><name>global::System::Threading</name>
+  </compound>
+  <compound refid="namespaceglobal_1_1_system_1_1_threading_1_1_tasks" kind="namespace"><name>global::System::Threading::Tasks</name>
+  </compound>
+  <compound refid="namespace_system" kind="namespace"><name>System</name>
+  </compound>
+  <compound refid="namespace_system_1_1_reflection" kind="namespace"><name>System::Reflection</name>
+  </compound>
+  <compound refid="_8_n_e_t_core_app_00_version_0av9_80_8_assembly_attributes_8cs" kind="file"><name>.NETCoreApp,Version=v9.0.AssemblyAttributes.cs</name>
+  </compound>
+  <compound refid="_registro_alumnos_8_assembly_info_8cs" kind="file"><name>RegistroAlumnos.AssemblyInfo.cs</name>
+  </compound>
+  <compound refid="_registro_alumnos_8_global_usings_8g_8cs" kind="file"><name>RegistroAlumnos.GlobalUsings.g.cs</name>
+  </compound>
+  <compound refid="_program_8cs" kind="file"><name>Program.cs</name>
+  </compound>
+  <compound refid="dir_a71c3b2ad23b9ff58220dd012d201987" kind="dir"><name>C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/obj/Debug</name>
+  </compound>
+  <compound refid="dir_d50011b03c5f667404c26b7341374ef5" kind="dir"><name>C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/obj/Debug/net9.0</name>
+  </compound>
+  <compound refid="dir_43724e81dd40e09f32417973865cdd64" kind="dir"><name>C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/obj</name>
+  </compound>
+</doxygenindex>

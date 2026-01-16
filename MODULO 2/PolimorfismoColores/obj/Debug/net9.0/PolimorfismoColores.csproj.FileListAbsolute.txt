@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\bin\Debug\net9.0\PolimorfismoColores.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\bin\Debug\net9.0\PolimorfismoColores.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\bin\Debug\net9.0\PolimorfismoColores.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\bin\Debug\net9.0\PolimorfismoColores.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\bin\Debug\net9.0\PolimorfismoColores.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\PolimorfismoColores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\PolimorfismoColores.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\PolimorfismoColores.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\PolimorfismoColores.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\PolimorfismoColores.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\refint\PolimorfismoColores.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\PolimorfismoColores.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\PolimorfismoColores.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\PolimorfismoColores\obj\Debug\net9.0\ref\PolimorfismoColores.dll

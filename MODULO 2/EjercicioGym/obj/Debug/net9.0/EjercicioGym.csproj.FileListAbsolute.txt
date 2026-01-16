@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\bin\Debug\net9.0\EjercicioGym.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\bin\Debug\net9.0\EjercicioGym.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\bin\Debug\net9.0\EjercicioGym.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\bin\Debug\net9.0\EjercicioGym.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\bin\Debug\net9.0\EjercicioGym.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\EjercicioGym.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\EjercicioGym.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\EjercicioGym.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\EjercicioGym.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\EjercicioGym.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\refint\EjercicioGym.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\EjercicioGym.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\EjercicioGym.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioGym\obj\Debug\net9.0\ref\EjercicioGym.dll

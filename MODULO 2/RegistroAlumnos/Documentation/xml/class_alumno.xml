@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="class_alumno" kind="class" language="C#" prot="public">
+    <compoundname>Alumno</compoundname>
+    <sectiondef kind="property">
+      <memberdef kind="property" id="class_alumno_1abb3b55a8f1b3b056cc8e38b93d539f23" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="yes" privatesettable="no" protectedsettable="no">
+        <type>string</type>
+        <definition>string Alumno.Nombre</definition>
+        <argsstring></argsstring>
+        <name>Nombre</name>
+        <qualifiedname>Alumno.Nombre</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="19" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="19" bodyend="19"/>
+      </memberdef>
+      <memberdef kind="property" id="class_alumno_1a6b4a58d79f2e64fb08ef2b5637747b69" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="yes" privatesettable="no" protectedsettable="no">
+        <type>string</type>
+        <definition>string Alumno.Apellido</definition>
+        <argsstring></argsstring>
+        <name>Apellido</name>
+        <qualifiedname>Alumno.Apellido</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="20" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="20" bodyend="20"/>
+      </memberdef>
+      <memberdef kind="property" id="class_alumno_1a0eb18524900a28cedd3f905f4a7b8d33" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="yes" privatesettable="no" protectedsettable="no">
+        <type>string</type>
+        <definition>string Alumno.Dui</definition>
+        <argsstring></argsstring>
+        <name>Dui</name>
+        <qualifiedname>Alumno.Dui</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="21" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="21" bodyend="21"/>
+      </memberdef>
+      <memberdef kind="property" id="class_alumno_1aa206d5993fad0a4d04689cc861a54c75" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="no" privatesettable="yes" protectedsettable="no">
+        <type>double</type>
+        <definition>double Alumno.NotaFinal</definition>
+        <argsstring></argsstring>
+        <name>NotaFinal</name>
+        <qualifiedname>Alumno.NotaFinal</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="22" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="22" bodyend="22"/>
+      </memberdef>
+      <memberdef kind="property" id="class_alumno_1aee51e69292875e36d048d26c7dbdacb8" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="yes" privatesettable="no" protectedsettable="no">
+        <type><ref refid="class_examen" kindref="compound">Examen</ref></type>
+        <definition>Examen Alumno.ExamenAlumno</definition>
+        <argsstring></argsstring>
+        <name>ExamenAlumno</name>
+        <qualifiedname>Alumno.ExamenAlumno</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="23" column="19" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="23" bodyend="23"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_alumno_1ac5380e8c8117aa0a1dd49528a32fef1b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Alumno.AsignarNotaFinal</definition>
+        <argsstring>()</argsstring>
+        <name>AsignarNotaFinal</name>
+        <qualifiedname>Alumno.AsignarNotaFinal</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="26" column="17" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="26" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="class_alumno_1a98e3e725f329b08287f92bc577146a2b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void Alumno.MostrarDatos</definition>
+        <argsstring>()</argsstring>
+        <name>MostrarDatos</name>
+        <qualifiedname>Alumno.MostrarDatos</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="32" column="17" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="32" bodyend="42"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" line="17" column="1" bodyfile="C:/Users/Grupo B/Documents/proyectos/MODULO 2/RegistroAlumnos/Program.cs" bodystart="18" bodyend="43"/>
+    <listofallmembers>
+      <member refid="class_alumno_1a6b4a58d79f2e64fb08ef2b5637747b69" prot="public" virt="non-virtual"><scope>Alumno</scope><name>Apellido</name></member>
+      <member refid="class_alumno_1ac5380e8c8117aa0a1dd49528a32fef1b" prot="public" virt="non-virtual"><scope>Alumno</scope><name>AsignarNotaFinal</name></member>
+      <member refid="class_alumno_1a0eb18524900a28cedd3f905f4a7b8d33" prot="public" virt="non-virtual"><scope>Alumno</scope><name>Dui</name></member>
+      <member refid="class_alumno_1aee51e69292875e36d048d26c7dbdacb8" prot="public" virt="non-virtual"><scope>Alumno</scope><name>ExamenAlumno</name></member>
+      <member refid="class_alumno_1a98e3e725f329b08287f92bc577146a2b" prot="public" virt="non-virtual"><scope>Alumno</scope><name>MostrarDatos</name></member>
+      <member refid="class_alumno_1abb3b55a8f1b3b056cc8e38b93d539f23" prot="public" virt="non-virtual"><scope>Alumno</scope><name>Nombre</name></member>
+      <member refid="class_alumno_1aa206d5993fad0a4d04689cc861a54c75" prot="public" virt="non-virtual"><scope>Alumno</scope><name>NotaFinal</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

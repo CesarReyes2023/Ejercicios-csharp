@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\bin\Debug\net9.0\EjercicioMultiplicacionBidimensional.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\bin\Debug\net9.0\EjercicioMultiplicacionBidimensional.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\bin\Debug\net9.0\EjercicioMultiplicacionBidimensional.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\bin\Debug\net9.0\EjercicioMultiplicacionBidimensional.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\bin\Debug\net9.0\EjercicioMultiplicacionBidimensional.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\EjercicioMultiplicacionBidimensional.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\EjercicioMultiplicacionBidimensional.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\EjercicioMultiplicacionBidimensional.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\EjercicioMultiplicacionBidimensional.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\EjercicioMultiplicacionBidimensional.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\refint\EjercicioMultiplicacionBidimensional.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\EjercicioMultiplicacionBidimensional.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\EjercicioMultiplicacionBidimensional.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioMultiplicacionBidimensional\obj\Debug\net9.0\ref\EjercicioMultiplicacionBidimensional.dll

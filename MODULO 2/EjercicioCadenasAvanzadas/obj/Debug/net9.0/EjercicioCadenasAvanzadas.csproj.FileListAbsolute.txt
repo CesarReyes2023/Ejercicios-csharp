@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\bin\Debug\net9.0\EjercicioCadenasAvanzadas.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\bin\Debug\net9.0\EjercicioCadenasAvanzadas.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\bin\Debug\net9.0\EjercicioCadenasAvanzadas.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\bin\Debug\net9.0\EjercicioCadenasAvanzadas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\bin\Debug\net9.0\EjercicioCadenasAvanzadas.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\EjercicioCadenasAvanzadas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\EjercicioCadenasAvanzadas.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\EjercicioCadenasAvanzadas.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\EjercicioCadenasAvanzadas.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\EjercicioCadenasAvanzadas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\refint\EjercicioCadenasAvanzadas.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\EjercicioCadenasAvanzadas.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\EjercicioCadenasAvanzadas.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\EjercicioCadenasAvanzadas\obj\Debug\net9.0\ref\EjercicioCadenasAvanzadas.dll

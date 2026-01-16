@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\bin\Debug\net9.0\RegistroTransporte.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\bin\Debug\net9.0\RegistroTransporte.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\bin\Debug\net9.0\RegistroTransporte.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\bin\Debug\net9.0\RegistroTransporte.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\bin\Debug\net9.0\RegistroTransporte.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\RegistroTransporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\RegistroTransporte.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\RegistroTransporte.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\RegistroTransporte.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\RegistroTransporte.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\refint\RegistroTransporte.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\RegistroTransporte.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\RegistroTransporte.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\RegistroTransporte\obj\Debug\net9.0\ref\RegistroTransporte.dll

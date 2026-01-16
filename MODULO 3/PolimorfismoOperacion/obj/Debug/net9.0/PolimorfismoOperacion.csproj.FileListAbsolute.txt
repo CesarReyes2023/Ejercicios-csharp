@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\bin\Debug\net9.0\PolimorfismoOperacion.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\bin\Debug\net9.0\PolimorfismoOperacion.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\bin\Debug\net9.0\PolimorfismoOperacion.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\bin\Debug\net9.0\PolimorfismoOperacion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\bin\Debug\net9.0\PolimorfismoOperacion.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\PolimorfismoOperacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\PolimorfismoOperacion.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\PolimorfismoOperacion.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\PolimorfismoOperacion.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\PolimorfismoOperacion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\refint\PolimorfismoOperacion.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\PolimorfismoOperacion.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\PolimorfismoOperacion.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\PolimorfismoOperacion\obj\Debug\net9.0\ref\PolimorfismoOperacion.dll

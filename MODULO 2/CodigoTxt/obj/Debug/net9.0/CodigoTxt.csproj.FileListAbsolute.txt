@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\bin\Debug\net9.0\CodigoTxt.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\bin\Debug\net9.0\CodigoTxt.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\bin\Debug\net9.0\CodigoTxt.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\bin\Debug\net9.0\CodigoTxt.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\bin\Debug\net9.0\CodigoTxt.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\CodigoTxt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\CodigoTxt.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\CodigoTxt.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\CodigoTxt.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\CodigoTxt.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\refint\CodigoTxt.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\CodigoTxt.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\CodigoTxt.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\CodigoTxt\obj\Debug\net9.0\ref\CodigoTxt.dll

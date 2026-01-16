@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\bin\Debug\net9.0\AbiertoCerrado.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\bin\Debug\net9.0\AbiertoCerrado.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\bin\Debug\net9.0\AbiertoCerrado.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\bin\Debug\net9.0\AbiertoCerrado.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\bin\Debug\net9.0\AbiertoCerrado.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\AbiertoCerrado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\AbiertoCerrado.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\AbiertoCerrado.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\AbiertoCerrado.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\AbiertoCerrado.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\refint\AbiertoCerrado.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\AbiertoCerrado.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\AbiertoCerrado.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\AbiertoCerrado\obj\Debug\net9.0\ref\AbiertoCerrado.dll

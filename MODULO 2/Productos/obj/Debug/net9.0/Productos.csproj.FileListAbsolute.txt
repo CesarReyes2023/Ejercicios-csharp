@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\bin\Debug\net9.0\Productos.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\bin\Debug\net9.0\Productos.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\bin\Debug\net9.0\Productos.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\bin\Debug\net9.0\Productos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\bin\Debug\net9.0\Productos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\Productos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\Productos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\Productos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\Productos.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\Productos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\refint\Productos.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\Productos.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\Productos.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\Productos\obj\Debug\net9.0\ref\Productos.dll

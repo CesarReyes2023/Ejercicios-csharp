@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\bin\Debug\net9.0\HerenciaAnimal.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\bin\Debug\net9.0\HerenciaAnimal.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\bin\Debug\net9.0\HerenciaAnimal.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\bin\Debug\net9.0\HerenciaAnimal.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\bin\Debug\net9.0\HerenciaAnimal.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\HerenciaAnimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\HerenciaAnimal.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\HerenciaAnimal.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\HerenciaAnimal.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\HerenciaAnimal.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\refint\HerenciaAnimal.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\HerenciaAnimal.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\HerenciaAnimal.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 2\HerenciaAnimal\obj\Debug\net9.0\ref\HerenciaAnimal.dll

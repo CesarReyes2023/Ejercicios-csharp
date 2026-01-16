@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\bin\Debug\net9.0\EjercicioResponsabilidad.exe
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\bin\Debug\net9.0\EjercicioResponsabilidad.deps.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\bin\Debug\net9.0\EjercicioResponsabilidad.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\bin\Debug\net9.0\EjercicioResponsabilidad.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\bin\Debug\net9.0\EjercicioResponsabilidad.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\EjercicioResponsabilidad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\EjercicioResponsabilidad.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\EjercicioResponsabilidad.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\EjercicioResponsabilidad.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\EjercicioResponsabilidad.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\refint\EjercicioResponsabilidad.dll
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\EjercicioResponsabilidad.pdb
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\EjercicioResponsabilidad.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\MODULO 3\EjercicioResponsabilidad\obj\Debug\net9.0\ref\EjercicioResponsabilidad.dll

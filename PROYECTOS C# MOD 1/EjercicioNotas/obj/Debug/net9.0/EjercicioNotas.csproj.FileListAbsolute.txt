@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\bin\Debug\net9.0\EjercicioNotas.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\bin\Debug\net9.0\EjercicioNotas.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\bin\Debug\net9.0\EjercicioNotas.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\bin\Debug\net9.0\EjercicioNotas.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\bin\Debug\net9.0\EjercicioNotas.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\EjercicioNotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\EjercicioNotas.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\EjercicioNotas.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\EjercicioNotas.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\EjercicioNotas.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\refint\EjercicioNotas.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\EjercicioNotas.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\EjercicioNotas.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\EjercicioNotas\obj\Debug\net9.0\ref\EjercicioNotas.dll

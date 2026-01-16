@@ -1,0 +1,14 @@
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\bin\Debug\net9.0\IngresarDatos.exe
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\bin\Debug\net9.0\IngresarDatos.deps.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\bin\Debug\net9.0\IngresarDatos.runtimeconfig.json
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\bin\Debug\net9.0\IngresarDatos.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\bin\Debug\net9.0\IngresarDatos.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\IngresarDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\IngresarDatos.AssemblyInfoInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\IngresarDatos.AssemblyInfo.cs
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\IngresarDatos.csproj.CoreCompileInputs.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\IngresarDatos.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\refint\IngresarDatos.dll
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\IngresarDatos.pdb
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\IngresarDatos.genruntimeconfig.cache
+C:\Users\Grupo B\Documents\proyectos\PROYECTOS C# MOD 1\IngresarDatos\obj\Debug\net9.0\ref\IngresarDatos.dll
